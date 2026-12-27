@@ -2,7 +2,9 @@
 
 用 p5.js 探索流场、文字和鼠标交互之间的关系。
 
-[查看页面](https://1111ww2.github.io/aaaa/)
+[打开作品](https://1111ww2.github.io/aaaa/) · [查看交互脚本](./sketch.js)
+
+点击画面开启声音，观察流场轨迹与 CHLOE 字样的叠加效果。
 
 ## 版本记录
 
